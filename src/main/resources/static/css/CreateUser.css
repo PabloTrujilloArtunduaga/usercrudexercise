@@ -1,0 +1,53 @@
+/* --- Estilos adicionales para Formularios --- */
+.form-label-custom {
+  font-weight: 600;
+  color: var(--text-main);
+  font-size: 0.9rem;
+}
+
+.form-control-custom {
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.form-control-custom:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.15);
+  outline: none;
+}
+
+/* Estilo para el input de ID de solo lectura */
+.form-control-custom[readonly] {
+  background-color: #f1f5f9;
+  color: #64748b;
+  cursor: not-allowed;
+  border-color: #e2e8f0;
+}
+
+/* Botón de Cancelar (Gris suave) */
+.btn-cancel {
+  background-color: #f1f5f9;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+  font-weight: 500;
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-cancel:hover {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+/* Mensajes de error de Thymeleaf en rojo suave */
+.error-text {
+  font-size: 0.85rem;
+  color: #dc2626;
+  margin-top: 0.35rem;
+  margin-bottom: 0;
+  font-weight: 500;
+}
